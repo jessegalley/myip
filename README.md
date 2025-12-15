@@ -16,7 +16,7 @@ To include in your own project:
 
 To build and run the binary:
 
-make build 
+    make build 
 
     ./bin/myip [-v[vv], -n]
 
